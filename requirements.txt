@@ -1,0 +1,6 @@
+fastapi
+python-multipart
+uvicorn
+pdfplumber
+httpx
+python-dotenv
